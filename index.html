@@ -793,11 +793,10 @@
           <div class="col-lg-8 text-center">
             <div class="section-header mb-4">
               <h2>Abstract Booklet Talks & Posters</h2>
-              <!--
+              <p><a href="ACSS2026_book_of_abstracts.pdf" target="_blank" rel="noopener">Download the Book of Abstracts (PDF)</a></p>
             </div>
             <div id="my-pdf" class="pdfobject-container"></div>
           </div>
-          -->
         </div>
       </div>
 
@@ -1232,10 +1231,9 @@
 
   <!-- Template Main Javascript File -->
   <script src="js/main.js"></script>
-  <script src="https://unpkg.com/pdfobject"></script>
+  <script src="https://unpkg.com/pdfobject@2.3.0/pdfobject.min.js"></script>
   <script>
-  // TODO: Update with new conference PDF when available
-  PDFObject.embed("Adventures_Chemical_Space_2026.pdf", "#my-pdf", {
+  PDFObject.embed("ACSS2026_book_of_abstracts.pdf", "#my-pdf", {
     title: "Abstract Booklet",
     pdfOpenParams: { view: 'Fit', page: '1' }
   });
